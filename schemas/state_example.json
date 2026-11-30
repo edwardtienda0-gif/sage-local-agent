@@ -1,0 +1,35 @@
+{
+  "agent_metadata": {
+    "name": "Sage",
+    "version": "1.2.0",
+    "mode": "offline_edge",
+    "active_model": "llama3.2:3b",
+    "stt_engine": "faster-whisper-tiny.en"
+  },
+  "environment": {
+    "location_zone": "Workshop_Bay_01",
+    "network_status": "offline",
+    "power_source": "24V_DC_Battery_Node"
+  },
+  "active_tasks": [
+    {
+      "task_id": "OPS-104",
+      "title": "Diagnostic teardown & torque spec verification",
+      "status": "in_progress",
+      "priority": "high",
+      "assigned_tech": "Lead_Tech"
+    },
+    {
+      "task_id": "OPS-105",
+      "title": "Inventory audit: metric sockets & electrical connectors",
+      "status": "pending",
+      "priority": "medium",
+      "assigned_tech": "Shop_Assistant"
+    }
+  ],
+  "session_metrics": {
+    "turns_since_handoff": 14,
+    "max_context_threshold": 20,
+    "last_checkpoint": "2026-11-30T13:00:00Z"
+  }
+}
